@@ -1,0 +1,5 @@
+avengers = ("Iron man", "Captain America", "Thor", "Hulk")
+print(avengers)
+print(type(avengers))
+print(avengers[0])
+print("I, am,  {}".format(avengers[0]))
